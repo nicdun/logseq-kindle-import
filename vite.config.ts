@@ -16,7 +16,6 @@ export default defineConfig({
   // Makes HMR available for development
   build: {
     target: "esnext",
-    minify: "esbuild",
   },
   test: {
     environment: "jsdom",

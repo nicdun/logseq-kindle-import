@@ -34,8 +34,8 @@
     "@types/react-dom": "19.3.0",
     "@typescript-eslint/eslint-plugin": "8.77.0",
     "@typescript-eslint/parser": "8.77.0",
-    "@vitejs/plugin-react": "4.7.0",
-    "@vitest/ui": "^3.2.4",
+    "@vitejs/plugin-react": "6.4.0",
+    "@vitest/ui": "^4.0.0",
     "autoprefixer": "10.5.4",
     "conventional-changelog-conventionalcommits": "10.4.3",
     "eslint": "^8.57.1",
@@ -49,9 +49,9 @@
     "tailwindcss": "^4.1.12",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.41.0",
-    "vite": "5.4.21",
+    "vite": "8.4.6",
     "vite-plugin-logseq": "1.1.2",
-    "vitest": "^3.2.4"
+    "vitest": "^4.0.0"
   },
   "logseq": {
     "id": "logseq-kindle-import",
