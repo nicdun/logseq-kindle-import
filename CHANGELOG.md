@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/nicdun/logseq-kindle-import/compare/v1.4.0...v1.4.1) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update tailwindcss monorepo to v4.1.13 ([#612](https://github.com/nicdun/logseq-kindle-import/issues/612)) ([fbb5e17](https://github.com/nicdun/logseq-kindle-import/commit/fbb5e178a983eab665e5a1a15757e630dd6eaff0))
+
 # [1.4.0](https://github.com/nicdun/logseq-kindle-import/compare/v1.3.0...v1.4.0) (2026-08-08)
 
 
