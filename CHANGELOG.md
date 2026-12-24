@@ -1,3 +1,9 @@
+## [1.4.2](https://github.com/nicdun/logseq-kindle-import/compare/v1.4.1...v1.4.2) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update react monorepo (major) ([#467](https://github.com/nicdun/logseq-kindle-import/issues/467)) ([b6ac778](https://github.com/nicdun/logseq-kindle-import/commit/b6ac77845f7fec0f5e3484963ad8fd8af10c7bf7))
+
 ## [1.4.1](https://github.com/nicdun/logseq-kindle-import/compare/v1.4.0...v1.4.1) (2026-12-24)
 
 ### Bug Fixes
