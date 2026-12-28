@@ -36,7 +36,7 @@
     "@typescript-eslint/parser": "8.77.0",
     "@vitejs/plugin-react": "6.4.0",
     "@vitest/ui": "^4.0.0",
-    "autoprefixer": "10.5.4",
+    "autoprefixer": "10.7.1",
     "conventional-changelog-conventionalcommits": "10.4.3",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.37.5",
